@@ -1,19 +1,22 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7dd3fc,100:0f172a&height=220&section=header&text=Dinesh&fontSize=60&fontColor=ffffff&animation=twinkling&desc=Full%20Stack%20Developer&descAlignY=68&descSize=22" alt="Dinesh - Full Stack Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1020,35:1e1b4b,70:7c3aed,100:7dd3fc&height=260&section=header&text=Dinesh&fontSize=72&fontColor=ffffff&fontAlignY=38&stroke=7dd3fc&strokeWidth=1&animation=twinkling&desc=Full%20Stack%20Developer&descSize=24&descAlignY=60" alt="Dinesh - Full Stack Developer" />
 
 <a href="https://github.com/dinesh7862">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7DD3FC&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Building+end-to-end+web+apps;Frontend+%7C+Backend+%7C+Cloud+%7C+AI" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=7DD3FC&center=true&vCenter=true&width=640&height=50&lines=Full+Stack+Developer;Building+end-to-end+web+apps;Frontend+%7C+Backend+%7C+Cloud+%7C+AI;Turning+ideas+into+products" alt="Typing SVG" />
 </a>
 
-<br/>
+<br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=dinesh7862&color=7dd3fc&style=flat-square&label=Profile+Views" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/dinesh7862?label=Followers&style=flat-square&color=7dd3fc&logo=github&logoColor=white" alt="Followers" />
+<img src="https://komarev.com/ghpvc/?username=dinesh7862&color=7c3aed&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/dinesh7862?label=FOLLOWERS&style=for-the-badge&color=7dd3fc&labelColor=0b1020&logo=github&logoColor=7dd3fc" alt="Followers" />
+<img src="https://img.shields.io/github/stars/dinesh7862?affiliations=OWNER&label=STARS&style=for-the-badge&color=f0abfc&labelColor=0b1020&logo=github&logoColor=f0abfc" alt="Stars" />
 
 </div>
 
----
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7c3aed,100:7dd3fc&height=3&section=header" width="100%" alt="divider" />
 
 ## 👋 Who I Am
 
@@ -24,71 +27,91 @@ const dinesh = {
 } as const;
 ```
 
----
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Quote" />
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7c3aed,100:7dd3fc&height=3&section=header" width="100%" alt="divider" />
 
 ## 🛠️ Tech Stack
 
+<div align="center">
+
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=js,ts,python,java,c,cpp" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=js,ts,python,java,c,cpp&theme=dark&perline=6" alt="Languages" />
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,vue" alt="Frontend" />
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,vue&theme=dark&perline=6" alt="Frontend" />
 
 **Backend / Infra**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,django,flask,docker,nginx" alt="Backend and infra" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,django,flask,docker,nginx&theme=dark&perline=6" alt="Backend and infra" />
 
 **Cloud**
 
-<img src="https://skillicons.dev/icons?i=aws,gcp,azure,vercel,firebase" alt="Cloud" />
+<img src="https://skillicons.dev/icons?i=aws,gcp,azure,vercel,firebase&theme=dark&perline=6" alt="Cloud" />
 
 **AI / Databases**
 
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,mongodb,postgres,mysql,redis" alt="AI and databases" />
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,mongodb,postgres,mysql,redis&theme=dark&perline=6" alt="AI and databases" />
 
 **Dev Tools**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman,figma" alt="Dev tools" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman,figma&theme=dark&perline=6" alt="Dev tools" />
 
----
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7c3aed,100:7dd3fc&height=3&section=header" width="100%" alt="divider" />
+
+## 🧊 3D Contribution Graph
+
+<div align="center">
+
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph" />
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7c3aed,100:7dd3fc&height=3&section=header" width="100%" alt="divider" />
 
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=dinesh7862&show_icons=true&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc&text_color=d8dee9" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dinesh7862&layout=compact&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=d8dee9" alt="Top languages" />
+<img height="190" src="https://github-readme-stats.vercel.app/api?username=dinesh7862&show_icons=true&hide_border=false&border_color=7c3aed&bg_color=35,0b1020,1e1b4b&title_color=7dd3fc&icon_color=a78bfa&text_color=e2e8f0&ring_color=7dd3fc&border_radius=14" alt="GitHub stats" />
+<img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dinesh7862&layout=compact&border_color=7c3aed&bg_color=35,0b1020,1e1b4b&title_color=7dd3fc&text_color=e2e8f0&border_radius=14" alt="Top languages" />
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com/?user=dinesh7862&background=2e3440&stroke=7dd3fc&ring=7dd3fc&fire=7dd3fc&currStreakNum=d8dee9&sideNums=d8dee9&currStreakLabel=7dd3fc&sideLabels=7dd3fc&dates=d8dee9&border=7dd3fc" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com/?user=dinesh7862&background=35,0b1020,1e1b4b&stroke=7c3aed&ring=7dd3fc&fire=f0abfc&currStreakNum=ffffff&sideNums=e2e8f0&currStreakLabel=7dd3fc&sideLabels=a78bfa&dates=94a3b8&border=7c3aed&border_radius=14" alt="GitHub streak" />
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7c3aed,100:7dd3fc&height=3&section=header" width="100%" alt="divider" />
 
 ## 🏆 GitHub Trophies
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=dinesh7862&theme=nord&no-frame=true&no-bg=true&margin-w=15" alt="GitHub trophies" />
+<img src="https://github-profile-trophy.vercel.app/?username=dinesh7862&theme=tokyonight&no-frame=true&no-bg=true&margin-w=15" alt="GitHub trophies" />
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7c3aed,100:7dd3fc&height=3&section=header" width="100%" alt="divider" />
 
 ## 📈 Contribution Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=dinesh7862&theme=nord&color=7dd3fc&line=7dd3fc&point=d8dee9&area=true&hide_border=true" alt="Contribution graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=dinesh7862&bg_color=0b1020&color=7dd3fc&line=a78bfa&point=f0abfc&area=true&area_color=7c3aed&title_color=7dd3fc&hide_border=true&radius=14" alt="Contribution graph" />
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/dinesh7862/dinesh7862/output/github-snake-dark.svg" alt="Contribution snake" />
 
 </div>
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7dd3fc,100:0f172a&height=120&section=footer" alt="Footer" />
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7dd3fc,35:7c3aed,70:1e1b4b,100:0b1020&height=140&section=footer&reversal=true" width="100%" alt="Footer" />
