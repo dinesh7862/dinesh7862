@@ -113,7 +113,7 @@ const dinesh = {
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=dinesh7862&theme=tokyonight&no-frame=true&no-bg=true&margin-w=15" alt="GitHub trophies" />
+<img src="https://github-profile-trophy.vercel.app/?username=dinesh7862&theme=tokyonight&column=7&margin-w=12&margin-h=12" alt="GitHub trophies" />
 
 </div>
 
