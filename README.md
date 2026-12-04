@@ -20,12 +20,29 @@
 
 ## 👋 Who I Am
 
+<table>
+<tr>
+<td width="220" align="center">
+
+<img src="https://images.weserv.nl/?url=github.com/dinesh7862.png&w=200&h=200&fit=cover&mask=circle" width="180" alt="Dinesh" />
+
+**Dinesh**
+
+`@dinesh7862`
+
+</td>
+<td>
+
 ```typescript
 const dinesh = {
   title: "Full Stack Developer",
   stack: ["Frontend", "Backend", "Cloud", "AI", "Databases", "DevOps"],
 } as const;
 ```
+
+</td>
+</tr>
+</table>
 
 <div align="center">
 
